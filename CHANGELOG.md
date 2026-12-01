@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-01)
 
 - Grafana 12.4 and later are supported, instead of 13.2 and later.
 - Tables with one row per access point or per radio, such as from SQL: numeric columns are metrics recognised by their name, `x` and `y` the position.
