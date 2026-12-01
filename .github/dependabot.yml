@@ -11,9 +11,12 @@ updates:
       exclude:
         - '@grafana/plugin-e2e'
     # ESLint majors wait until @grafana/eslint-config and eslint-plugin-react support them, TypeScript majors
-    # until typescript-eslint does; the create-plugin scaffold brings them. @types/node follows the Node of CI.
+    # until typescript-eslint does; the create-plugin scaffold brings them. @stylistic/eslint-plugin 6 drops
+    # rules that @grafana/eslint-config still sets. @types/node follows the Node of CI.
     ignore:
       - dependency-name: 'eslint'
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@stylistic/eslint-plugin'
         update-types: ['version-update:semver-major']
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major']
