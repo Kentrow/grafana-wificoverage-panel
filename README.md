@@ -34,11 +34,11 @@ npm run dev              # watch build into dist/
 docker compose up -d     # Grafana, Prometheus and a simulated exporter
 ```
 
-| Service            | URL                   | Purpose                                                                                |
-| ------------------ | --------------------- | -------------------------------------------------------------------------------------- |
-| Grafana OSS 12.4.0 | http://localhost:3000 | Dashboards "Wi-Fi coverage (dev)", "Wi-Fi AP detail" and "Wi-Fi coverage (e2e)"        |
-| Simulated exporter | http://localhost:9105 | `aruba_*` metrics of the data contract; its home page takes an access point down or up |
-| Prometheus         | http://localhost:9090 | Scrapes the exporter every 5 s                                                         |
+| Service            | URL                   | Purpose                                                                                                            |
+| ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Grafana OSS 12.4.0 | http://localhost:3000 | Dashboards "Wi-Fi coverage (dev)", "Wi-Fi AP detail", "Wi-Fi coverage (e2e)" and "Wi-Fi coverage (saved by 0.1.1)" |
+| Simulated exporter | http://localhost:9105 | `aruba_*` metrics of the data contract; its home page takes an access point down or up                             |
+| Prometheus         | http://localhost:9090 | Scrapes the exporter every 5 s                                                                                     |
 
 To use other ports, set `GRAFANA_PORT`, `PROMETHEUS_PORT` or `EXPORTER_PORT`, for instance in a `.env` file next to `docker-compose.yaml` (ignored by git).
 
@@ -52,6 +52,8 @@ npm run e2e              # Grafana must be running; set GRAFANA_URL if it is not
 ```
 
 The Jest tests cover the radio model (computation time included), the join of the data frames, plan editing and the what-if mode. The model tests run in Jest's `node` environment with the same ES2015 target as the build, so that the measured times are meaningful. The end-to-end tests use `@grafana/plugin-e2e` with TestData frames shaped like Prometheus ones, so they do not depend on the exporter.
+
+`tests/compatibility.spec.ts` opens `provisioning/dashboards/saved-0.1.1.json`, a dashboard saved with the released plugin 0.1.1, and expects what 0.1.1 showed. Do not generate or save this dashboard again: when a change breaks the test, add a step to `src/migrations.ts`.
 
 ## Packaging and release
 

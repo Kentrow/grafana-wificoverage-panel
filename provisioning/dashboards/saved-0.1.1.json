@@ -1,0 +1,217 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": {
+          "type": "grafana",
+          "uid": "-- Grafana --"
+        },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "liveNow": false,
+  "panels": [
+    {
+      "datasource": {
+        "type": "grafana-testdata-datasource",
+        "uid": "trlxrdZVk"
+      },
+      "gridPos": {
+        "h": 10,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "id": 1,
+      "options": {
+        "allowPlanEditing": true,
+        "allowWhatIf": true,
+        "apPositions": {},
+        "band": "5GHz",
+        "bandModels": {},
+        "colorMode": "gradient",
+        "floor": "",
+        "floorplanUrl": "",
+        "geometry": {
+          "size_m": [
+            62,
+            24
+          ],
+          "walls": [
+            {
+              "from": [
+                0.7,
+                0.1
+              ],
+              "material": "drywall",
+              "to": [
+                0.7,
+                0.9
+              ]
+            }
+          ]
+        },
+        "heatmapOpacity": 0.6,
+        "materials": {},
+        "resolutionM": 0.5,
+        "showApLabels": true,
+        "showLegend": true,
+        "showRanges": false,
+        "showWalls": true,
+        "thresholds": {
+          "fair": -75,
+          "floor": -90,
+          "good": -67,
+          "weak": -82
+        },
+        "view": "rssi"
+      },
+      "pluginVersion": "0.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-testdata-datasource",
+            "uid": "trlxrdZVk"
+          },
+          "rawFrameContent": "[{\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_info\", \"ap\": \"ap-1\", \"model\": \"AP-635\", \"x\": \"0.2\", \"y\": \"0.5\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_up\", \"ap\": \"ap-1\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-1\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-1\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-1\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-1\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [36]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-1\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-1\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [37]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_info\", \"ap\": \"ap-2\", \"model\": \"AP-535\", \"x\": \"0.5\", \"y\": \"0.5\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_up\", \"ap\": \"ap-2\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-2\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-2\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [6]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-2\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-2\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [36]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_info\", \"ap\": \"ap-3\", \"model\": \"AP-635\", \"x\": \"0.8\", \"y\": \"0.5\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_up\", \"ap\": \"ap-3\"}}]}, \"data\": {\"values\": [[1700000000000], [0]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-3\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-3\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [11]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-3\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-3\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [40]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-3\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-3\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [69]]}}]",
+          "refId": "A",
+          "scenarioId": "raw_frame"
+        }
+      ],
+      "title": "Defaults",
+      "type": "kentrow-wificoverage-panel"
+    },
+    {
+      "datasource": {
+        "type": "grafana-testdata-datasource",
+        "uid": "trlxrdZVk"
+      },
+      "gridPos": {
+        "h": 10,
+        "w": 12,
+        "x": 12,
+        "y": 0
+      },
+      "id": 2,
+      "options": {
+        "allowPlanEditing": true,
+        "allowWhatIf": false,
+        "apPositions": {
+          "ap-2": [
+            0.6,
+            0.3
+          ]
+        },
+        "band": "2.4GHz",
+        "bandModels": {
+          "2.4GHz": {
+            "n": 3.4
+          }
+        },
+        "colorMode": "steps",
+        "floor": "",
+        "floorplanUrl": "",
+        "geometry": {
+          "size_m": [
+            60,
+            20
+          ],
+          "walls": [
+            {
+              "from": [
+                0.35,
+                0
+              ],
+              "material": "concrete",
+              "to": [
+                0.35,
+                1
+              ]
+            },
+            {
+              "from": [
+                0.7,
+                0.1
+              ],
+              "material": "drywall",
+              "to": [
+                0.7,
+                0.9
+              ]
+            }
+          ]
+        },
+        "heatmapOpacity": 0.8,
+        "materials": {
+          "concrete": {
+            "2.4GHz": 20,
+            "5GHz": 25,
+            "6GHz": 30
+          }
+        },
+        "planImages": {
+          "": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMzAwIDEwMCI+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNmNmY2ZjQiLz48bGluZSB4MT0iMTA1IiB5MT0iMCIgeDI9IjEwNSIgeTI9IjEwMCIgc3Ryb2tlPSIjNWI2MTZiIiBzdHJva2Utd2lkdGg9IjMiLz48L3N2Zz4="
+        },
+        "resolutionM": 1,
+        "showApLabels": false,
+        "showLegend": true,
+        "showRanges": true,
+        "showWalls": true,
+        "thresholds": {
+          "fair": -62,
+          "floor": -85,
+          "good": -55,
+          "weak": -70
+        },
+        "view": "bestAp"
+      },
+      "pluginVersion": "0.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-testdata-datasource",
+            "uid": "trlxrdZVk"
+          },
+          "rawFrameContent": "[{\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_info\", \"ap\": \"ap-1\", \"model\": \"AP-635\", \"x\": \"0.2\", \"y\": \"0.5\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_up\", \"ap\": \"ap-1\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-1\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-1\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-1\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-1\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [36]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-1\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-1\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [37]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_info\", \"ap\": \"ap-2\", \"model\": \"AP-535\", \"x\": \"0.5\", \"y\": \"0.5\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_up\", \"ap\": \"ap-2\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-2\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-2\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [6]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-2\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-2\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [36]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_info\", \"ap\": \"ap-3\", \"model\": \"AP-635\", \"x\": \"0.8\", \"y\": \"0.5\"}}]}, \"data\": {\"values\": [[1700000000000], [1]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_ap_up\", \"ap\": \"ap-3\"}}]}, \"data\": {\"values\": [[1700000000000], [0]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-3\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-3\", \"band\": \"2.4GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [11]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-3\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-3\", \"band\": \"5GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [40]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_tx_power_dbm\", \"ap\": \"ap-3\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [16]]}}, {\"schema\": {\"refId\": \"A\", \"fields\": [{\"name\": \"Time\", \"type\": \"time\"}, {\"name\": \"Value\", \"type\": \"number\", \"labels\": {\"__name__\": \"aruba_radio_channel\", \"ap\": \"ap-3\", \"band\": \"6GHz\"}}]}, \"data\": {\"values\": [[1700000000000], [69]]}}]",
+          "refId": "A",
+          "scenarioId": "raw_frame"
+        }
+      ],
+      "title": "Customised",
+      "type": "kentrow-wificoverage-panel"
+    }
+  ],
+  "preload": false,
+  "refresh": "",
+  "schemaVersion": 42,
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "timepicker": {
+    "refresh_intervals": [
+      "5s",
+      "10s",
+      "30s",
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "2h",
+      "1d"
+    ]
+  },
+  "timezone": "browser",
+  "title": "Wi-Fi coverage (saved by 0.1.1)",
+  "uid": "wifi-coverage-saved-0-1-1"
+}
