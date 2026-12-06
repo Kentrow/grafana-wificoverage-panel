@@ -136,3 +136,9 @@ Outside the editor, **What if** in the legend lets anyone try changes and see th
 | Metal (dB)          | 25      | 30    | 30    |
 
 These defaults are orders of magnitude, to be calibrated.
+
+## Grafana versions
+
+The plugin works with Grafana 12.4 and later. It follows the versions that Grafana Labs [still supports](https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/#what-to-know-about-version-support): each change is tested on the latest patch of every minor version since the oldest one supported, and on the nightly build.
+
+Once Grafana Labs stops supporting a version, a later release of the plugin may require a newer Grafana. That never happens in a patch release, and the changelog says so. Dashboards saved with an older version of the plugin keep working.

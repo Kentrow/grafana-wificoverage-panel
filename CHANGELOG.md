@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The README says which Grafana versions the plugin follows: those Grafana Labs supports, 12.4 and later today.
+
 ## 0.2.0 (2026-12-01)
 
 - Grafana 12.4 and later are supported, instead of 13.2 and later.
