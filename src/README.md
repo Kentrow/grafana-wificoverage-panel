@@ -43,6 +43,8 @@ When the data uses other names, set them in the **Data** options: **AP label** a
 
 These exporters do not know where the access points are: place them by hand on the plan, see below. The positions are saved in the panel. Name each query with the refId given, and set the **Data** options.
 
+The recipes have not been confirmed on real hardware yet: if you use one, or have queries for another exporter, please [say how it goes](https://github.com/Kentrow/grafana-wificoverage-panel/issues/70).
+
 ### UniFi with UnPoller
 
 [UnPoller](https://unpoller.com) exports the radios of each access point. Its `band` label (`2.4`, `5`, `6`) is read as it is. In **Data**, set **AP label** to `name`, **Info metric** to `device_info` and **Transmit power metric** to `radio_transmit_power`.
