@@ -55,6 +55,8 @@ The Jest tests cover the radio model (computation time included), the join of th
 
 `tests/compatibility.spec.ts` opens `provisioning/dashboards/saved-0.1.1.json`, a dashboard saved with the released plugin 0.1.1, and expects what 0.1.1 showed. Do not generate or save this dashboard again: when a change breaks the test, add a step to `src/migrations.ts`.
 
+CI runs the end-to-end tests on every Grafana minor version since `grafanaDependency` in `src/plugin.json`, and on the nightly build. The plugin follows the versions Grafana Labs supports, as [src/README.md](src/README.md#grafana-versions) says: raise `grafanaDependency`, there and in the Docker Compose default, only once the oldest one is out of support, and not in a patch release.
+
 ## Packaging and release
 
 ```shell
