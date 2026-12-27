@@ -1,7 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 (2026-12-27)
 
+First stable version: same panel as 0.2.0.
+
+- A change that would break a dashboard or its queries now waits for the next major version.
+- The UniFi recipe of the README has been tested on a real network.
 - The README says which Grafana versions the plugin follows: those Grafana Labs supports, 12.4 and later today.
 
 ## 0.2.0 (2026-12-01)
