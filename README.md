@@ -61,12 +61,14 @@ CI runs the end-to-end tests on every Grafana minor version since `grafanaDepend
 
 ```shell
 npm run package          # production build, then artifacts/kentrow-wificoverage-panel-<version>.zip
-npx -y @grafana/plugin-validator@latest artifacts/kentrow-wificoverage-panel-<version>.zip
+npx -y @grafana/plugin-validator@latest -sourceCodeUri file://./ artifacts/kentrow-wificoverage-panel-<version>.zip
 ```
 
 The archive holds a folder named after the plugin ID, to unzip into the Grafana plugins directory. A local build is not signed: allow it with `GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS=kentrow-wificoverage-panel`.
 
 Pushing a `v*` tag runs the release workflow: it builds the plugin, signs it with the access policy token stored in the `GRAFANA_ACCESS_POLICY_TOKEN` repository secret, attests its provenance and attaches the archive to a draft GitHub release. The tag must match the version in `package.json`.
+
+Before that, the workflow validates the plugin with its source code, and stops on a known high severity vulnerability in `package-lock.json`, even in a development dependency. The "Release check" job of the CI does the same on every pull request: it must pass before a tag is pushed, since release tags cannot be moved.
 
 ## Layout
 
