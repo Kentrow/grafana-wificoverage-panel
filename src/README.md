@@ -43,7 +43,7 @@ When the data uses other names, set them in the **Data** options: **AP label** a
 
 These exporters do not know where the access points are: place them by hand on the plan, see below. The positions are saved in the panel. Name each query with the refId given, and set the **Data** options.
 
-The recipes have not been confirmed on real hardware yet: if you use one, or have queries for another exporter, please [say how it goes](https://github.com/Kentrow/grafana-wificoverage-panel/issues/70).
+The UniFi recipe has been tested on a real network, the Omada one not yet: if you use it, or have queries for another exporter, please [say how it goes](https://github.com/Kentrow/grafana-wificoverage-panel/issues/70).
 
 ### UniFi with UnPoller
 
@@ -143,4 +143,6 @@ These defaults are orders of magnitude, to be calibrated.
 
 The plugin works with Grafana 12.4 and later. It follows the versions that Grafana Labs [still supports](https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/#what-to-know-about-version-support): each change is tested on the latest patch of every minor version since the oldest one supported, and on the nightly build.
 
-Once Grafana Labs stops supporting a version, a later release of the plugin may require a newer Grafana. That never happens in a patch release, and the changelog says so. Dashboards saved with an older version of the plugin keep working.
+Once Grafana Labs stops supporting a version, a later release of the plugin may require a newer Grafana. That never happens in a patch release, and the changelog says so.
+
+Dashboards saved with an older version of the plugin keep working. Since 1.0.0, a change that would break a dashboard or its queries, such as an option removed or a metric name no longer read, waits for the next major version.
