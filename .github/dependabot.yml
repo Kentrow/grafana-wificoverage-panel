@@ -12,7 +12,9 @@ updates:
         - '@grafana/plugin-e2e'
     # ESLint majors wait until @grafana/eslint-config and eslint-plugin-react support them, TypeScript majors
     # until typescript-eslint does; the create-plugin scaffold brings them. @stylistic/eslint-plugin 6 drops
-    # rules that @grafana/eslint-config still sets. @types/node follows the Node of CI.
+    # rules that @grafana/eslint-config still sets. @types/node follows the Node of CI. @grafana/ui is numbered
+    # apart from Grafana since 100.0.0: stay on the 13.x that goes with the other @grafana packages, whose types
+    # it shares, so that the grafana group updates the five together.
     ignore:
       - dependency-name: 'eslint'
         update-types: ['version-update:semver-major']
@@ -22,6 +24,8 @@ updates:
         update-types: ['version-update:semver-major']
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      - dependency-name: '@grafana/ui'
+        versions: ['>=99']
     open-pull-requests-limit: 5
     commit-message:
       prefix: 'chore'
