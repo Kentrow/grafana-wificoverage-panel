@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.0.0 (2026-12-27)
+## 1.0.1 (2026-12-27)
 
-First stable version: same panel as 0.2.0.
+First stable version: same panel as 0.2.0. 1.0.0 was not released.
 
 - A change that would break a dashboard or its queries now waits for the next major version.
 - The UniFi recipe of the README has been tested on a real network.
