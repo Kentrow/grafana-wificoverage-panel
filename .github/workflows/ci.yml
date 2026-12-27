@@ -130,6 +130,38 @@ jobs:
           path: ${{ steps.metadata.outputs.plugin-id }}
           retention-days: 5
 
+  # The check that the release workflow runs before it creates a release: known vulnerabilities in the lock file,
+  # development dependencies included, plugin.json, README. On its own, so that a new vulnerability shows on the
+  # pull request without blocking it; fix it before pushing a release tag.
+  validate:
+    name: Release check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: build
+    env:
+      PLUGIN_ID: ${{ needs.build.outputs.plugin-id }}
+      ARCHIVE: ${{ needs.build.outputs.plugin-id }}-${{ needs.build.outputs.plugin-version }}.zip
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js environment
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Download plugin
+        uses: actions/download-artifact@v8
+        with:
+          path: ${{ runner.temp }}/plugin/${{ needs.build.outputs.plugin-id }}
+          name: ${{ needs.build.outputs.plugin-id }}-${{ needs.build.outputs.plugin-version }}
+
+      - name: Validate plugin
+        run: |
+          (cd "$RUNNER_TEMP/plugin" && zip -qr "$ARCHIVE" "$PLUGIN_ID")
+          npx -y @grafana/plugin-validator@latest -sourceCodeUri file://./ "$RUNNER_TEMP/plugin/$ARCHIVE"
+
   resolve-versions:
     name: Resolve e2e images
     runs-on: ubuntu-latest
