@@ -1,6 +1,6 @@
 {
   "name": "kentrow-wificoverage-panel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "scripts": {
     "build": "webpack -c ./.config/webpack/webpack.config.ts --env production",
     "dev": "webpack -w -c ./.config/webpack/webpack.config.ts --env development",
@@ -88,7 +88,8 @@
     },
     "i18next-pseudo": {
       "i18next": "26.5.11"
-    }
+    },
+    "parse5": "8.1.1"
   },
   "packageManager": "npm@10.9.9"
 }
